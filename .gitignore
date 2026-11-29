@@ -1,2 +1,84 @@
 data/
-.venv
+
+# === Python & Окружение ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+.conda/
+*.egg-info/
+dist/
+build/
+
+# === Jupyter Notebooks ===
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+
+# === Данные (Data) ===
+# В Git храним только код, данные — в DVC, S3 или локально
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.sqlite
+*.db
+# Исключение: если есть крошечные семплы или словари маппинга, их можно разрешить явно:
+# !data/sample.csv
+
+# === Модели, чекпоинты и веса ===
+models/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.tflite
+*.safetensors
+*.bin
+*.joblib
+*.xgb
+*.cbm
+*.lgb
+
+# === Трекинг экспериментов и логи ===
+logs/
+mlruns/
+wandb/
+.neptune/
+lightning_logs/
+tensorboard/
+events.out.tfevents.*
+*.log
+
+# === Секреты и конфиги ===
+.env
+.env.*
+*.pem
+*.key
+secrets.yaml
+secrets.json
+kaggle.json
+
+# === IDE и ОС ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
