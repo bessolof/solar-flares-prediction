@@ -82,3 +82,5 @@ kaggle.json
 *.swo
 .DS_Store
 Thumbs.db
+
+*NFGH*
